@@ -48,14 +48,20 @@ export default function Workouts() {
             <p className="text-stone-600">{workoutsThisWeek(workouts)} this week · {workouts.length} total</p>
           )}
         </div>
-        <Link href="/workouts/new" className="rounded-full bg-accent text-white px-4 py-2 font-medium">+ Log workout</Link>
+        <div className="flex gap-2">
+          <Link href="/workouts/plan" className="rounded-full border border-stone-300 bg-white px-4 py-2 font-medium">3-day plan</Link>
+          <Link href="/workouts/new" className="rounded-full bg-accent text-white px-4 py-2 font-medium">+ Log workout</Link>
+        </div>
       </div>
 
       {!ready ? <p className="text-stone-500">Loading…</p> : workouts.length === 0 ? (
         <div className="rounded-2xl bg-white border border-stone-200 p-6 text-center">
           <p className="font-medium mb-1">No workouts logged yet</p>
-          <p className="text-sm text-stone-600 mb-4">Log your first workout to start tracking history and progress.</p>
-          <Link href="/workouts/new" className="rounded-full bg-accent text-white px-4 py-2 font-medium">Log your first workout</Link>
+          <p className="text-sm text-stone-600 mb-4">Start from the 3-day Press / Pull / Hinge plan, or log a workout from scratch.</p>
+          <div className="flex flex-wrap justify-center gap-2">
+            <Link href="/workouts/plan" className="rounded-full bg-accent text-white px-4 py-2 font-medium">View 3-day plan</Link>
+            <Link href="/workouts/new" className="rounded-full border border-stone-300 bg-white px-4 py-2 font-medium">Log your first workout</Link>
+          </div>
         </div>
       ) : (
         <>

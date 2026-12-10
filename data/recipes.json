@@ -5,6 +5,7 @@
   "platform": "facebook",
   "author": "GP Gabriela Polacek",
   "sourceUrl": "https://facebook.com/reel/3609303049247727/",
+  "image": "/api/recipe-photo/thanksgiving-harvest-salad",
   "category": "side",
   "servings": null,
   "ingredients": [
@@ -132,6 +133,7 @@
   "platform": "facebook",
   "author": "Ed Cudlipp",
   "sourceUrl": "https://facebook.com/reel/29346114595020212/",
+  "image": "/api/recipe-photo/crispy-smashed-potatoes-whipped-feta",
   "category": "side",
   "servings": "10\u201312",
   "ingredients": [
@@ -211,6 +213,7 @@
   "platform": "facebook",
   "author": "The House Of Wellness",
   "sourceUrl": "https://facebook.com/reel/1058199922931032/",
+  "image": "/api/recipe-photo/one-pan-dumplings",
   "category": "dinner",
   "servings": null,
   "ingredients": [
@@ -306,6 +309,7 @@
   "platform": "instagram",
   "author": "_food_love_life_",
   "sourceUrl": "https://www.instagram.com/reel/DEOA4aIOvR0/",
+  "image": "/api/recipe-photo/protein-pizza-bites",
   "category": "dinner",
   "servings": "about 12 large bites",
   "ingredients": [
@@ -372,6 +376,7 @@
   "platform": "instagram",
   "author": "flavorsbyfrangipane",
   "sourceUrl": "https://www.instagram.com/reel/CvyTPLqtS_2/",
+  "image": "/api/recipe-photo/bang-bang-chicken-skewers",
   "category": "dinner",
   "servings": null,
   "ingredients": [
@@ -445,6 +450,7 @@
   "platform": "instagram",
   "author": "eatwitzo",
   "sourceUrl": "https://www.instagram.com/reel/DT1VEd1AYyv/",
+  "image": "/api/recipe-photo/chicken-pot-pie-soup",
   "category": "soup",
   "servings": null,
   "ingredients": [
@@ -552,6 +558,7 @@
   "platform": "instagram",
   "author": "fridasofiaeats",
   "sourceUrl": "https://www.instagram.com/reel/DOjM2VTjeG0/",
+  "image": "/api/recipe-photo/fall-tortellini-soup",
   "category": "soup",
   "servings": null,
   "ingredients": [
@@ -653,6 +660,7 @@
   "platform": "instagram",
   "author": "celinandcenzo",
   "sourceUrl": "https://www.instagram.com/reel/DOB-nwbD8OE/",
+  "image": "/api/recipe-photo/birria-tacos",
   "category": "dinner",
   "servings": null,
   "ingredients": [
@@ -777,6 +785,7 @@
   "platform": "instagram",
   "author": "lucymakes_",
   "sourceUrl": "https://www.instagram.com/reel/DRWP-mgDlx9/",
+  "image": "/api/recipe-photo/dinner-rolls",
   "category": "baking",
   "servings": "15 XL or 24 regular rolls",
   "ingredients": [
@@ -859,6 +868,7 @@
   "platform": "instagram",
   "author": "elijahcraig",
   "sourceUrl": "https://www.instagram.com/p/Cj63GXVDKua/",
+  "image": "/api/recipe-photo/spiced-old-fashioned",
   "category": "cocktail",
   "servings": "1 drink",
   "ingredients": [
@@ -908,6 +918,7 @@
   "platform": "instagram",
   "author": "jaylynn_little",
   "sourceUrl": "https://www.instagram.com/reel/CkJN7kfO6hx/",
+  "image": "/api/recipe-photo/devils-margarita",
   "category": "cocktail",
   "servings": "1 drink",
   "ingredients": [
@@ -956,6 +967,7 @@
   "platform": "instagram",
   "author": "shane_aidan_fit",
   "sourceUrl": "https://www.instagram.com/reel/C-ECf2iP9Am/",
+  "image": "/api/recipe-photo/slow-cooked-barbacoa",
   "category": "dinner",
   "servings": null,
   "ingredients": [
@@ -1039,6 +1051,7 @@
   "platform": "instagram",
   "author": "ninjacreamidelights",
   "sourceUrl": "https://www.instagram.com/reel/DIb_dnRsU6R/",
+  "image": "/api/recipe-photo/oreo-mcflurry-creami",
   "category": "dessert",
   "servings": "1 pint",
   "ingredients": [
@@ -1087,6 +1100,7 @@
   "platform": "instagram",
   "author": "foodiefromvt",
   "sourceUrl": "https://www.instagram.com/reel/DIosanHRO71/",
+  "image": "/api/recipe-photo/overnight-cookie-dough",
   "category": "dessert",
   "servings": "6 servings",
   "ingredients": [
@@ -1150,6 +1164,7 @@
   "platform": "instagram",
   "author": "a_sutherland_belle",
   "sourceUrl": "https://www.instagram.com/reel/CipmYvypI_S/",
+  "image": "/api/recipe-photo/spicy-lasagna-soup",
   "category": "soup",
   "servings": null,
   "ingredients": [
@@ -1287,6 +1302,7 @@
   "platform": "instagram",
   "author": "cookinginthemidwest",
   "sourceUrl": "https://www.instagram.com/reel/ChKTX6qjBsw/",
+  "image": "/api/recipe-photo/air-fryer-steak-bites",
   "category": "dinner",
   "servings": null,
   "ingredients": [
@@ -1336,6 +1352,7 @@
   "platform": "instagram",
   "author": "cookingkatielady",
   "sourceUrl": "https://www.instagram.com/reel/DFOR3ampqQ1/",
+  "image": "/api/recipe-photo/sea-salt-honey-ice-cream",
   "category": "dessert",
   "servings": "4 servings",
   "ingredients": [
@@ -1379,6 +1396,7 @@
   "platform": "instagram",
   "author": "fitnessproductfinder",
   "sourceUrl": "https://www.instagram.com/reel/DJP2IUOyXE9/",
+  "image": "/api/recipe-photo/double-oreo-protein-ice-cream",
   "category": "dessert",
   "servings": "1 pint",
   "ingredients": [
@@ -1427,6 +1445,7 @@
   "platform": "instagram",
   "author": "ninjacreamidelights",
   "sourceUrl": "https://www.instagram.com/reel/DIcLw3WMX1O/",
+  "image": "/api/recipe-photo/cosmic-brownie-protein-ice-cream",
   "category": "dessert",
   "servings": "1 pint",
   "ingredients": [
@@ -1484,6 +1503,7 @@
   "platform": "instagram",
   "author": "theflexibledietinglifestyle",
   "sourceUrl": "https://www.instagram.com/reel/Cj8wO0xA1Px/",
+  "image": "/api/recipe-photo/honey-mustard-pretzel-tenders",
   "category": "dinner",
   "servings": null,
   "ingredients": [
@@ -1546,6 +1566,7 @@
   "platform": "instagram",
   "author": "theflexibledietinglifestyle",
   "sourceUrl": "https://www.instagram.com/reel/Cjquw8vpmxe/",
+  "image": "/api/recipe-photo/nashville-hot-honey-tenders",
   "category": "dinner",
   "servings": "12 tenders",
   "ingredients": [

@@ -34,7 +34,15 @@ export default function Home() {
       {shown.length === 0 && <p className="text-stone-500">No recipes match.</p>}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((r) => (
-          <article key={r.id} className="rounded-2xl bg-white shadow-sm border border-stone-200 p-4 flex flex-col gap-2">
+          <article key={r.id} className="rounded-2xl bg-white shadow-sm border border-stone-200 p-4 flex flex-col gap-2 overflow-hidden">
+            {r.image && (
+              <Link href={`/recipes/${r.id}`} className="-mx-4 -mt-4 mb-1 block">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={r.image} alt={r.title} loading="lazy"
+                  className="h-40 w-full object-cover"
+                  onError={(e) => { e.currentTarget.style.display = "none"; }} />
+              </Link>
+            )}
             <div className="flex gap-2 text-xs">
               <span className="rounded-full bg-stone-100 px-2 py-0.5 capitalize">{r.platform}</span>
               <span className="rounded-full bg-orange-50 text-accent px-2 py-0.5 capitalize">{r.category}</span>

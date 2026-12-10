@@ -18,6 +18,12 @@ export default function RecipePage({ params }: { params: { id: string } }) {
         <SelectControls id={r.id} />
         <a href={r.sourceUrl} target="_blank" rel="noreferrer" className="text-sm font-medium text-accent underline">Original post ↗</a>
       </div>
+      {r.image && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={r.image} alt={r.title}
+          className="mt-4 h-64 w-full rounded-2xl object-cover border border-stone-200"
+          onError={(e) => { e.currentTarget.style.display = "none"; }} />
+      )}
       {r.notes && <p className="mt-4 rounded-xl bg-amber-50 border border-amber-200 p-3 text-sm">{r.notes}</p>}
       <h2 className="text-lg font-semibold mt-6 mb-2">Ingredients</h2>
       <ul className="rounded-2xl bg-white border border-stone-200 divide-y divide-stone-100">

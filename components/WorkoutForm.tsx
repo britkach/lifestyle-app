@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import {
   Exercise, Workout, WorkoutType, newId, todayISO, useWorkouts,
 } from "@/lib/lifestyle";
+import type { WorkoutPrefill } from "@/lib/workout-plan";
 
 const input = "rounded-xl border border-stone-300 bg-white px-3 py-2 w-full";
 const smallInput = "rounded-lg border border-stone-300 bg-white px-2 py-1.5 w-full";
@@ -22,15 +23,17 @@ const numOrNull = (v: string) => {
   return v.trim() === "" || Number.isNaN(n) ? null : n;
 };
 
-export default function WorkoutForm({ existing }: { existing?: Workout }) {
+export default function WorkoutForm({ existing, initial }: { existing?: Workout; initial?: WorkoutPrefill }) {
   const router = useRouter();
   const { save } = useWorkouts();
   const [date, setDate] = useState(existing?.date ?? todayISO());
-  const [title, setTitle] = useState(existing?.title ?? "");
+  const [title, setTitle] = useState(existing?.title ?? initial?.title ?? "");
   const [type, setType] = useState<WorkoutType>(existing?.type ?? "strength");
   const [notes, setNotes] = useState(existing?.notes ?? "");
   const [exercises, setExercises] = useState<Exercise[]>(
-    existing?.exercises.length ? existing.exercises : [blankExercise()]
+    existing?.exercises.length ? existing.exercises
+      : initial?.exercises.length ? initial.exercises
+      : [blankExercise()]
   );
   const [error, setError] = useState("");
 
@@ -105,6 +108,9 @@ export default function WorkoutForm({ existing }: { existing?: Workout }) {
                 </button>
               )}
             </div>
+            {initial?.hints[ex.id] && (
+              <p className="mt-2 text-xs text-stone-500">{initial.hints[ex.id]}</p>
+            )}
 
             {ex.mode === "sets" ? (
               <div className="mt-3 space-y-2">
@@ -180,7 +186,7 @@ export default function WorkoutForm({ existing }: { existing?: Workout }) {
         <button type="submit" className="rounded-full bg-accent text-white px-5 py-2.5 font-medium">
           {existing ? "Save changes" : "Log workout"}
         </button>
-        <button type="button" onClick={() => router.push(existing ? `/workouts/${existing.id}` : "/workouts")}
+        <button type="button" onClick={() => router.push(existing ? `/workouts/${existing.id}` : initial ? "/workouts/plan" : "/workouts")}
           className="rounded-full border border-stone-300 bg-white px-5 py-2.5 font-medium">
           Cancel
         </button>

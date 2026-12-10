@@ -1,4 +1,4 @@
-# Lifestyle — personal app shell (local only)
+# Lifestyle — personal app
 
 Brian's personal lifestyle app: **Recipes**, **Workouts**, and **Blood Work**
 in one place. The name is a placeholder — change it in one place,
@@ -26,8 +26,18 @@ Navigation: top bar on desktop, bottom tab bar on mobile
   whose captions contained both ingredients and steps. Search/filter library,
   step-by-step cooking view, combined shopping list with servings multipliers,
   merged/grouped ingredients, and check-offs. Seed data: `data/recipes.json`
-  (steps paraphrased, not copied captions).
-- **Workouts** (`/workouts`, `/workouts/new`, `/workouts/[id]`): log a workout
+  (steps paraphrased, not copied captions). All 21 recipes have a photo
+  (shown on cards and detail). Photos are stored as base64 JPEG text in
+  `data/recipe-photos.ts` and served by `app/api/recipe-photo/[id]/route.ts`
+  (`/api/recipe-photo/<id>`), because the GitHub push route for this app is
+  UTF-8 text only and binary JPGs cannot be pushed as files. The Facebook/
+  Instagram connectors don't expose post thumbnails, so photos came from
+  image search and were downloaded locally — provenance and rights note in
+  `data/recipe-photo-provenance.md`.
+- **Workouts** (`/workouts`, `/workouts/plan`, `/workouts/new`,
+  `/workouts/[id]`): 3-day/week plan (Press / Pull / Hinge, ~45 min each,
+  templates in `lib/workout-plan.ts`) with "Start workout" prefill of the
+  log form; log a workout
   (date, title, strength/cardio/other, notes) with exercises as sets
   (reps + weight lb) or cardio (duration/distance); add/remove exercises and
   sets in the form. History list, view/edit/delete (confirm on delete),
@@ -41,12 +51,17 @@ Navigation: top bar on desktop, bottom tab bar on mobile
   default units/ranges — defaults only, match the lab report; not medical
   advice. Panel history, out-of-range flags vs the stored range, per-marker
   trend across panels (SVG line + list), edit/delete (confirm on delete).
-  No seed lab values.
+  No seed lab values. **CSV import** (`lib/labCsv.ts`,
+  `components/BloodCsvImport.tsx`): import Rythm Health exports (Rythm app:
+  Dashboard → Health Records → Download All → CSV; no public API) or generic
+  lab CSVs — flexible header detection, preview with out-of-range flags,
+  duplicate skip/replace choice, confirm before saving.
 
 ## Data & persistence (current state)
 
-Everything is **localStorage in this browser only** — no auth, no Supabase,
-no deploy yet:
+Live at https://lifestyle-app-steel.vercel.app (repo
+`britkach/lifestyle-app`), but data is **localStorage in this browser
+only** — no auth or Supabase yet:
 
 | Key | Contents |
 | --- | --- |
@@ -63,16 +78,16 @@ distance, distanceUnit }`, `LabPanel { id, date, lab, notes, markers[] }`,
 
 ## Deliberately not built yet
 
-- **No auth / Supabase / deploy.** Local only; repo name and Supabase project
-  not decided yet.
+- **No auth / Supabase.** Deployed on Vercel; Supabase project not decided
+  yet, so data does not sync between devices.
 - **No in-app imports.** A web app can't read Facebook/Instagram saved items
   or Apple Health directly. Import path = Muse reads them through its
   connectors (saved posts for recipes; Apple Health for workout data),
   extracts structured records, and loads them in (reseed JSON now, upsert
   into Supabase later). 41 more recipe candidates from the 2026-12-10 scan
   lack full captions and would need video/blog extraction.
-- No recipe editing UI or photos; no lab-report PDF upload/OCR yet
-  (manual marker entry only).
+- No recipe editing UI; no lab-report PDF upload/OCR yet (CSV import and
+  manual marker entry only).
 
 ## Where Supabase slots in later
 
@@ -91,10 +106,6 @@ distance, distanceUnit }`, `LabPanel { id, date, lab, notes, markers[] }`,
 
 ## Next steps (need Brian)
 
-1. **Pick the app name** (placeholder "Lifestyle" in `lib/app.ts`) and the
-   **repo name** (e.g. `britkach/lifestyle-app` — not `recipe-app` anymore).
-   Brian creates the private GitHub repo (Muse's GitHub app can't), then
-   code can be pushed.
+1. **Pick the app name** (placeholder "Lifestyle" in `lib/app.ts`).
 2. Pick/create a Supabase project (note free-project limits on existing
    accounts) for auth + owner-only storage, especially blood work.
-3. Create the Vercel project from the repo and deploy.
