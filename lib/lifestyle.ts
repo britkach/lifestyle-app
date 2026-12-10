@@ -208,3 +208,172 @@ export const MARKER_TEMPLATES: Omit<Marker, "id" | "value">[] = [
   { name: "ALT", unit: "U/L", refLow: null, refHigh: 44 },
   { name: "AST", unit: "U/L", refLow: null, refHigh: 40 },
 ];
+
+// ---------------------------------------------------------------------------
+// Body tracker + imported daily health metrics
+// Canonical storage is metric (cm / kg); display units live in the profile.
+// ---------------------------------------------------------------------------
+
+export interface BodyProfile {
+  heightCm: number | null;
+  dateOfBirth: string; // YYYY-MM-DD or ""
+  sex: "" | "female" | "male" | "other" | "prefer-not-to-say";
+  heightUnit: "imperial" | "metric";
+  weightUnit: "lb" | "kg";
+}
+
+export const DEFAULT_BODY_PROFILE: BodyProfile = {
+  heightCm: null,
+  dateOfBirth: "",
+  sex: "",
+  heightUnit: "imperial",
+  weightUnit: "lb",
+};
+
+export const BODY_PROFILE_KEY = "lifestyle-body-profile";
+
+export function useBodyProfile() {
+  const [profile, setProfile, ready] = useLocalState<BodyProfile>(
+    BODY_PROFILE_KEY,
+    DEFAULT_BODY_PROFILE
+  );
+  // Merge defaults so older/partial stored profiles stay valid.
+  return { profile: { ...DEFAULT_BODY_PROFILE, ...profile }, setProfile, ready };
+}
+
+export interface BodyMeasurement {
+  id: string;
+  date: string; // YYYY-MM-DD
+  weightKg: number | null;
+  bodyFatPct: number | null;
+  waistCm: number | null;
+  chestCm: number | null;
+  armCm: number | null;
+  thighCm: number | null;
+  notes: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export const BODY_MEASUREMENTS_KEY = "lifestyle-body-measurements";
+
+export function useBodyMeasurements() {
+  const [measurements, setMeasurements, ready] = useLocalState<BodyMeasurement[]>(
+    BODY_MEASUREMENTS_KEY,
+    []
+  );
+  const sorted = [...measurements].sort(
+    (a, b) => b.date.localeCompare(a.date) || b.createdAt.localeCompare(a.createdAt)
+  );
+  return {
+    measurements: sorted,
+    ready,
+    save: (m: BodyMeasurement) =>
+      setMeasurements((prev) => {
+        const i = prev.findIndex((x) => x.id === m.id);
+        if (i === -1) return [...prev, m];
+        const next = [...prev];
+        next[i] = m;
+        return next;
+      }),
+    remove: (id: string) => setMeasurements((prev) => prev.filter((x) => x.id !== id)),
+  };
+}
+
+export const LB_PER_KG = 2.2046226218;
+export const CM_PER_IN = 2.54;
+
+export function kgToDisplay(kg: number, unit: "lb" | "kg"): number {
+  return unit === "lb" ? kg * LB_PER_KG : kg;
+}
+export function displayToKg(value: number, unit: "lb" | "kg"): number {
+  return unit === "lb" ? value / LB_PER_KG : value;
+}
+export function cmToDisplay(cm: number, unit: "lb" | "kg"): number {
+  // Circumferences follow the weight-unit preference: imperial -> inches.
+  return unit === "lb" ? cm / CM_PER_IN : cm;
+}
+export function displayToCm(value: number, unit: "lb" | "kg"): number {
+  return unit === "lb" ? value * CM_PER_IN : value;
+}
+
+/** BMI from height + weight, or null if either is missing/implausible. */
+export function computeBmi(heightCm: number | null, weightKg: number | null): number | null {
+  if (!heightCm || !weightKg || heightCm < 50 || heightCm > 280 || weightKg <= 0) return null;
+  const m = heightCm / 100;
+  return weightKg / (m * m);
+}
+
+export interface HealthDay {
+  id: string;
+  date: string; // YYYY-MM-DD
+  steps: number | null;
+  restingHeartRate: number | null; // bpm
+  sleepHours: number | null;
+  weightKg: number | null;
+  activeCalories: number | null; // kcal
+  source: string; // e.g. "Apple Health", "Garmin via Apple Health", "CSV import"
+  createdAt: string;
+  updatedAt: string;
+}
+
+export const HEALTH_DAYS_KEY = "lifestyle-health-days";
+
+export function useHealthDays() {
+  const [days, setDays, ready] = useLocalState<HealthDay[]>(HEALTH_DAYS_KEY, []);
+  const sorted = [...days].sort((a, b) => b.date.localeCompare(a.date));
+  return {
+    days: sorted,
+    ready,
+    /** Insert new days; for an existing date, non-null imported fields win. */
+    mergeDays: (incoming: HealthDay[]) =>
+      setDays((prev) => {
+        const byDate = new Map(prev.map((d) => [d.date, d]));
+        for (const inc of incoming) {
+          const existing = byDate.get(inc.date);
+          if (!existing) {
+            byDate.set(inc.date, inc);
+          } else {
+            byDate.set(inc.date, {
+              ...existing,
+              steps: inc.steps ?? existing.steps,
+              restingHeartRate: inc.restingHeartRate ?? existing.restingHeartRate,
+              sleepHours: inc.sleepHours ?? existing.sleepHours,
+              weightKg: inc.weightKg ?? existing.weightKg,
+              activeCalories: inc.activeCalories ?? existing.activeCalories,
+              source: inc.source || existing.source,
+              updatedAt: inc.updatedAt,
+            });
+          }
+        }
+        return [...byDate.values()];
+      }),
+    remove: (id: string) => setDays((prev) => prev.filter((x) => x.id !== id)),
+    clear: () => setDays([]),
+  };
+}
+
+/** Average of a metric over the trailing N days ending at the latest day. */
+export function healthAverage(
+  days: HealthDay[],
+  field: "steps" | "restingHeartRate" | "sleepHours" | "weightKg" | "activeCalories",
+  windowDays: number
+): { average: number; count: number; endDate: string } | null {
+  if (days.length === 0) return null;
+  const endDate = days[0].date; // days sorted newest first
+  const end = new Date(`${endDate}T00:00:00`);
+  const start = new Date(end);
+  start.setDate(start.getDate() - (windowDays - 1));
+  const pad = (n: number) => String(n).padStart(2, "0");
+  const startISO = `${start.getFullYear()}-${pad(start.getMonth() + 1)}-${pad(start.getDate())}`;
+  const values = days
+    .filter((d) => d.date >= startISO && d.date <= endDate)
+    .map((d) => d[field])
+    .filter((v): v is number => v != null);
+  if (values.length === 0) return null;
+  return {
+    average: values.reduce((a, b) => a + b, 0) / values.length,
+    count: values.length,
+    endDate,
+  };
+}

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { fmtDate, isOutOfRange, usePanels } from "@/lib/lifestyle";
 import BloodCsvImport from "@/components/BloodCsvImport";
+import InsightsPanel from "@/components/InsightsPanel";
 
 export default function BloodWork() {
   const { panels, ready, save } = usePanels();
@@ -55,6 +56,8 @@ export default function BloodWork() {
         Personal tracking only — not medical advice. Data is currently stored only in
         this browser until Supabase owner-only storage is set up.
       </p>
+
+      {ready && <InsightsPanel panels={panels} />}
 
       {ready && (
         <BloodCsvImport panels={panels} onSavePanels={(ps) => ps.forEach((p) => save(p))} />

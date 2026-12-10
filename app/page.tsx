@@ -3,12 +3,20 @@ import Link from "next/link";
 import { recipes } from "@/lib/recipes";
 import { useStore } from "@/components/Store";
 import { APP_NAME, APP_TAGLINE } from "@/lib/app";
-import { useWorkouts, usePanels, workoutsThisWeek, isOutOfRange, fmtDate } from "@/lib/lifestyle";
+import {
+  useWorkouts, usePanels, workoutsThisWeek, isOutOfRange, fmtDate,
+  useBodyMeasurements, useBodyProfile, useHealthDays, kgToDisplay, healthAverage,
+} from "@/lib/lifestyle";
 
 export default function Home() {
   const { selections } = useStore();
   const { workouts, ready: workoutsReady } = useWorkouts();
   const { panels, ready: panelsReady } = usePanels();
+  const { measurements, ready: bodyReady } = useBodyMeasurements();
+  const { profile } = useBodyProfile();
+  const { days: healthDays } = useHealthDays();
+  const latestWeight = measurements.find((m) => m.weightKg != null);
+  const steps7 = healthAverage(healthDays, "steps", 7);
   const nSel = Object.keys(selections).length;
   const latestPanel = panels[0];
   const outOfRange = latestPanel ? latestPanel.markers.filter(isOutOfRange).length : 0;
@@ -53,6 +61,33 @@ export default function Home() {
         </section>
 
         <section className={card}>
+          <h2 className="font-semibold text-lg">⚖️ Body</h2>
+          {!bodyReady ? (
+            <p className="text-sm text-stone-500">Loading…</p>
+          ) : measurements.length === 0 && healthDays.length === 0 ? (
+            <p className="text-sm text-stone-600">
+              No measurements yet. Log weight and measurements, and import
+              Apple Health / Garmin daily data.
+            </p>
+          ) : (
+            <p className="text-sm text-stone-600">
+              {latestWeight?.weightKg != null
+                ? `Latest weight ${kgToDisplay(latestWeight.weightKg, profile.weightUnit).toFixed(1)} ${profile.weightUnit} (${fmtDate(latestWeight.date)}).`
+                : "No weight logged yet."}
+              {steps7 && (
+                <span className="block">
+                  Steps averaging {Math.round(steps7.average).toLocaleString()}/day (last 7 days).
+                </span>
+              )}
+            </p>
+          )}
+          <div className="mt-auto flex gap-2 pt-2">
+            <Link href="/body" className={btnSolid}>+ Log measurement</Link>
+            <Link href="/body" className={btn}>Body tracker</Link>
+          </div>
+        </section>
+
+        <section className={card}>
           <h2 className="font-semibold text-lg">🩸 Blood Work</h2>
           {!panelsReady ? (
             <p className="text-sm text-stone-500">Loading…</p>
@@ -74,7 +109,7 @@ export default function Home() {
         </section>
       </div>
       <p className="text-xs text-stone-500 mt-6">
-        Workout and blood-work data currently live only in this browser (localStorage)
+        Workout, body, health, and blood-work data currently live only in this browser (localStorage)
         until Supabase sign-in and owner-only storage are set up.
       </p>
     </div>
