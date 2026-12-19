@@ -1652,5 +1652,439 @@
    "Stir remaining yogurt, hot sauce and ranch seasoning into a dipping sauce.",
    "Drizzle tenders with honey, top with pickles, serve with sauce."
   ]
+ },
+ {
+  "id": "blueberry-baked-oats",
+  "title": "Blueberry Baked Oats",
+  "platform": "facebook",
+  "author": "Facebook (creator not shown)",
+  "sourceUrl": "https://facebook.com/reel/1731596858668194/",
+  "image": "/api/recipe-photo/blueberry-baked-oats",
+  "category": "breakfast",
+  "servings": "6 meals \u00b7 472 cal, 39g protein per meal",
+  "ingredients": [
+   {
+    "quantity": 3.5,
+    "unit": "cup",
+    "item": "old-fashioned rolled oats"
+   },
+   {
+    "quantity": 2,
+    "unit": "",
+    "item": "ripe bananas",
+    "note": "236g peeled"
+   },
+   {
+    "quantity": 2,
+    "unit": "",
+    "item": "large eggs"
+   },
+   {
+    "quantity": 2,
+    "unit": "cup",
+    "item": "liquid egg whites"
+   },
+   {
+    "quantity": 2,
+    "unit": "cup",
+    "item": "nonfat Greek yogurt"
+   },
+   {
+    "quantity": 2,
+    "unit": "tsp",
+    "item": "baking powder"
+   },
+   {
+    "quantity": 4,
+    "unit": "tsp",
+    "item": "vanilla extract",
+    "note": "3 tsp in oats, 1 tsp in topping"
+   },
+   {
+    "quantity": 1,
+    "unit": "tsp",
+    "item": "cinnamon"
+   },
+   {
+    "quantity": 0.25,
+    "unit": "tsp",
+    "item": "salt"
+   },
+   {
+    "quantity": 0.375,
+    "unit": "cup",
+    "item": "zero-calorie sweetener",
+    "note": "1/4 cup in oats, 2 tbsp in topping"
+   },
+   {
+    "quantity": 3,
+    "unit": "cup",
+    "item": "blueberries",
+    "note": "for topping"
+   },
+   {
+    "quantity": 2,
+    "unit": "tbsp",
+    "item": "water",
+    "note": "for topping"
+   },
+   {
+    "quantity": 3,
+    "unit": "tbsp",
+    "item": "chia seeds",
+    "note": "for topping"
+   },
+   {
+    "quantity": 2,
+    "unit": "tsp",
+    "item": "lemon juice",
+    "note": "for topping"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 350\u00b0F and lightly grease a 9x13 baking dish.",
+   "Mash the bananas right in the dish, then stir in the eggs, egg whites, yogurt, 3 tsp vanilla, cinnamon, salt and 1/4 cup sweetener until smooth.",
+   "Fold in the oats and baking powder, level the top, and let it stand 10 minutes so the oats absorb some liquid.",
+   "Bake uncovered 40\u201350 minutes, until golden and set in the middle.",
+   "Meanwhile simmer the blueberries with the water over medium heat 8\u201310 minutes, crushing them as they soften.",
+   "Off the heat, stir in the chia, lemon juice, remaining vanilla and sweetener; rest 15 minutes to thicken into a jam.",
+   "Cool the oats 15 minutes, spread the blueberry jam over the top, and portion into 6 meals."
+  ]
+ },
+ {
+  "id": "roasted-garlic-parmesan-chicken-rice-bake",
+  "title": "Roasted Garlic Parmesan Chicken & Rice Bake",
+  "platform": "facebook",
+  "author": "Facebook (creator not shown)",
+  "sourceUrl": "https://facebook.com/reel/1130956539905846/",
+  "image": "/api/recipe-photo/roasted-garlic-parmesan-chicken-rice-bake",
+  "category": "dinner",
+  "servings": "6 meals \u00b7 598 cal, 62g protein per meal",
+  "ingredients": [
+   {
+    "quantity": 2,
+    "unit": "lb",
+    "item": "boneless, skinless chicken breast",
+    "note": "cubed"
+   },
+   {
+    "quantity": 1,
+    "unit": "cup",
+    "item": "dry jasmine rice",
+    "note": "185g"
+   },
+   {
+    "quantity": 2,
+    "unit": "cup",
+    "item": "low-sodium chicken broth"
+   },
+   {
+    "quantity": 8,
+    "unit": "oz",
+    "item": "reduced-fat cream cheese",
+    "note": "1 block"
+   },
+   {
+    "quantity": 0.5,
+    "unit": "cup",
+    "item": "parmesan cheese",
+    "note": "freshly grated"
+   },
+   {
+    "quantity": 1,
+    "unit": "",
+    "item": "whole garlic bulb"
+   },
+   {
+    "quantity": 1,
+    "unit": "tsp",
+    "item": "olive oil"
+   },
+   {
+    "quantity": null,
+    "unit": "",
+    "item": "fresh parsley",
+    "note": "for garnish"
+   },
+   {
+    "quantity": 2,
+    "unit": "tsp",
+    "item": "garlic powder"
+   },
+   {
+    "quantity": 2,
+    "unit": "tsp",
+    "item": "Italian seasoning"
+   },
+   {
+    "quantity": 2,
+    "unit": "tsp",
+    "item": "onion powder"
+   },
+   {
+    "quantity": 2,
+    "unit": "tbsp",
+    "item": "smoked paprika"
+   },
+   {
+    "quantity": 1,
+    "unit": "tsp",
+    "item": "salt"
+   },
+   {
+    "quantity": 0.5,
+    "unit": "tsp",
+    "item": "black pepper"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 400\u00b0F. Spread the uncooked rice in a 9x13 baking dish, pour in the broth, and stir so the rice sits in an even layer.",
+   "Toss the chicken cubes with all the seasonings until well coated, then arrange them over the rice with the tops exposed.",
+   "Cut the top off the garlic bulb, drizzle it with the olive oil, and set it cut-side up in the dish. Cover tightly with foil.",
+   "Bake 40\u201350 minutes, until the rice is tender and the chicken hits 165\u00b0F inside; if the rice is still firm, splash in hot broth, re-cover, and keep baking.",
+   "Uncover, squeeze the roasted garlic cloves into the rice, and stir in the cream cheese and parmesan until melted and creamy.",
+   "Return to the oven uncovered 5\u20138 minutes, broiling the last 1\u20132 minutes if you want a golden top. Finish with parsley and divide into 6 meals."
+  ]
+ },
+ {
+  "id": "sweet-potato-egg-bake",
+  "title": "Sweet Potato Egg Bake",
+  "platform": "facebook",
+  "author": "Facebook (creator not shown)",
+  "sourceUrl": "https://facebook.com/reel/2955269094843150/",
+  "image": "/api/recipe-photo/sweet-potato-egg-bake",
+  "category": "breakfast",
+  "servings": "6 meals \u00b7 461 cal, 40g protein per meal",
+  "ingredients": [
+   {
+    "quantity": 60,
+    "unit": "",
+    "item": "frozen sweet potato tots/puffs",
+    "note": "1 full bag, Alexia brand in the original"
+   },
+   {
+    "quantity": 10,
+    "unit": "oz",
+    "item": "turkey breakfast sausage",
+    "note": "cooked and crumbled"
+   },
+   {
+    "quantity": 8,
+    "unit": "",
+    "item": "large eggs"
+   },
+   {
+    "quantity": 2,
+    "unit": "cup",
+    "item": "liquid egg whites"
+   },
+   {
+    "quantity": 2,
+    "unit": "cup",
+    "item": "cottage cheese",
+    "note": "blended smooth"
+   },
+   {
+    "quantity": 1,
+    "unit": "",
+    "item": "red bell pepper",
+    "note": "diced"
+   },
+   {
+    "quantity": 1,
+    "unit": "",
+    "item": "small yellow onion",
+    "note": "diced"
+   },
+   {
+    "quantity": 1,
+    "unit": "",
+    "item": "small zucchini",
+    "note": "diced"
+   },
+   {
+    "quantity": 0.25,
+    "unit": "cup",
+    "item": "parmesan cheese",
+    "note": "grated, for the top"
+   },
+   {
+    "quantity": null,
+    "unit": "",
+    "item": "green onions",
+    "note": "sliced, to finish"
+   },
+   {
+    "quantity": 1,
+    "unit": "tsp",
+    "item": "garlic powder"
+   },
+   {
+    "quantity": 1,
+    "unit": "tsp",
+    "item": "smoked paprika"
+   },
+   {
+    "quantity": 0.5,
+    "unit": "tsp",
+    "item": "onion powder"
+   },
+   {
+    "quantity": 0.5,
+    "unit": "tsp",
+    "item": "black pepper"
+   },
+   {
+    "quantity": 0.5,
+    "unit": "tsp",
+    "item": "salt"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 400\u00b0F and coat a 9x13 baking dish with cooking spray.",
+   "Whisk the eggs, egg whites, blended cottage cheese and all the seasonings together right in the dish until smooth.",
+   "Add the frozen sweet potato tots, sausage, bell pepper, onion and zucchini, and stir gently so everything is spread through the egg mixture.",
+   "Scatter the parmesan over the top and bake uncovered 45\u201355 minutes, until the centre is fully set (give it 5 more minutes if needed).",
+   "Top with green onions, rest 10 minutes, then cut into 6 large servings."
+  ]
+ },
+ {
+  "id": "red-wine-braised-beef-pie",
+  "title": "Red Wine Braised Beef Pie",
+  "platform": "facebook",
+  "author": "Facebook (creator not shown)",
+  "sourceUrl": "https://facebook.com/reel/1177652671463757/",
+  "image": "/api/recipe-photo/red-wine-braised-beef-pie",
+  "category": "dinner",
+  "servings": "6 meals \u00b7 560 cal, 36g protein per meal",
+  "ingredients": [
+   {
+    "quantity": 32,
+    "unit": "oz",
+    "item": "beef chuck roast",
+    "note": "trimmed and cubed"
+   },
+   {
+    "quantity": 1,
+    "unit": "",
+    "item": "medium yellow onion",
+    "note": "diced"
+   },
+   {
+    "quantity": 3,
+    "unit": "",
+    "item": "medium carrots",
+    "note": "chopped"
+   },
+   {
+    "quantity": 6,
+    "unit": "oz",
+    "item": "baby bella mushrooms",
+    "note": "quartered"
+   },
+   {
+    "quantity": 3,
+    "unit": "",
+    "item": "garlic cloves",
+    "note": "minced"
+   },
+   {
+    "quantity": 3,
+    "unit": "tbsp",
+    "item": "tomato paste"
+   },
+   {
+    "quantity": 3,
+    "unit": "tbsp",
+    "item": "all-purpose flour"
+   },
+   {
+    "quantity": 0.75,
+    "unit": "cup",
+    "item": "dry red wine",
+    "note": "Cabernet Sauvignon"
+   },
+   {
+    "quantity": 0.5,
+    "unit": "cup",
+    "item": "unsalted beef broth"
+   },
+   {
+    "quantity": 1,
+    "unit": "tbsp",
+    "item": "Worcestershire sauce"
+   },
+   {
+    "quantity": 4,
+    "unit": "",
+    "item": "fresh thyme sprigs"
+   },
+   {
+    "quantity": 2,
+    "unit": "",
+    "item": "bay leaves"
+   },
+   {
+    "quantity": null,
+    "unit": "",
+    "item": "fresh parsley",
+    "note": "for garnish"
+   },
+   {
+    "quantity": 2,
+    "unit": "tsp",
+    "item": "salt",
+    "note": "plus more for the potatoes"
+   },
+   {
+    "quantity": 1,
+    "unit": "tsp",
+    "item": "black pepper",
+    "note": "plus more for the potatoes"
+   },
+   {
+    "quantity": 1,
+    "unit": "tsp",
+    "item": "garlic powder"
+   },
+   {
+    "quantity": 1,
+    "unit": "tsp",
+    "item": "smoked paprika"
+   },
+   {
+    "quantity": 32,
+    "unit": "oz",
+    "item": "Yukon Gold potatoes",
+    "note": "for the mash"
+   },
+   {
+    "quantity": 0.5,
+    "unit": "cup",
+    "item": "nonfat Greek yogurt",
+    "note": "for the mash"
+   },
+   {
+    "quantity": 0.25,
+    "unit": "cup",
+    "item": "skim milk",
+    "note": "for the mash"
+   },
+   {
+    "quantity": 1,
+    "unit": "tbsp",
+    "item": "butter",
+    "note": "for the mash"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 325\u00b0F. In a deep 9x13 baking dish, toss the beef, onion, carrots, mushrooms, garlic, tomato paste, flour, wine and seasonings until coated.",
+   "Stir in the broth and Worcestershire, then tuck in the thyme and bay leaves. Cover tightly with foil.",
+   "Braise 2.5\u20133.5 hours, until the beef is fork-tender. Fish out the thyme and bay leaves and shred some of the beef with two forks.",
+   "Raise the oven to 400\u00b0F and bake uncovered 20\u201340 minutes so the liquid reduces to a thick gravy.",
+   "Meanwhile peel and cube the potatoes, boil 15\u201320 minutes until tender, drain, and mash with the yogurt, milk, butter, salt and pepper.",
+   "Rest the filling 15 minutes, spread the mash over the top, and rake fork ridges across the surface.",
+   "Bake at 425\u00b0F for 12 minutes, then broil 2\u20134 minutes until golden. Garnish with parsley and divide into 6 meals."
+  ]
  }
 ]

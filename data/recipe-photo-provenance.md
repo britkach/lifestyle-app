@@ -36,3 +36,14 @@ Notes:
 - `birria-tacos.jpg` is 380x380, the largest download-safe candidate that passed preflight; all others are 572-800px wide.
 - A few source-page URLs returned by image-search do not match the image subject (e.g. birria tacos, one-pan dumplings); they are recorded as returned. The downloaded images themselves were visually verified to show the dish.
 - These are third-party food photos used as local placeholders/illustrations for a personal app; check rights before any public/commercial use.
+
+## Auto-update additions — 2026-12-18
+
+Four recipes saved on Facebook Dec 17–18, 2026, added by the recipe auto-update job. Same method as above: image-search photo of the dish (not the creator's photo), downloaded, resized to max 800px wide, JPEG quality 82, visually checked, stored as base64 in `data/recipe-photos.ts`.
+
+| Recipe | File | Source | Source page |
+|---|---|---|---|
+| Blueberry Baked Oats (`blueberry-baked-oats`) | (800x1066) | image-search: "blueberry baked oats casserole blueberry topping" | https://www.leyarecipes.com/blueberry-baked-oatmeal/ |
+| Roasted Garlic Parmesan Chicken & Rice Bake (`roasted-garlic-parmesan-chicken-rice-bake`) | (800x893) | image-search: "creamy chicken and rice casserole baking dish" | https://vliet.me/creamy-chicken-rice-casserole/ |
+| Sweet Potato Egg Bake (`sweet-potato-egg-bake`) | (800x1000) | image-search: "sweet potato egg bake breakfast casserole sausage" | https://www.emiliorecipes.com/sweet-potato-egg-casserole/ |
+| Red Wine Braised Beef Pie (`red-wine-braised-beef-pie`) | (800x1215) | image-search: "red wine braised beef cottage pie mashed potatoes" | https://lecoupdegrace.ca/en/recipe/red-wine-braised-beef-shepherds-pie/ |
