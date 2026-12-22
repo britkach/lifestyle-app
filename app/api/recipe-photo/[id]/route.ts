@@ -1,4 +1,5 @@
 import { recipePhotos } from "@/data/recipe-photos";
+import { recipePhotos2 } from "@/data/recipe-photos-2";
 
 // Photos are stored as base64 text in data/recipe-photos.ts because the
 // GitHub push route for this app is UTF-8 text only (binary JPGs cannot
@@ -9,7 +10,7 @@ export function GET(
   _request: Request,
   { params }: { params: { id: string } }
 ) {
-  const base64 = recipePhotos[params.id];
+  const base64 = recipePhotos[params.id] ?? recipePhotos2[params.id];
   if (!base64) {
     return new Response("Not found", { status: 404 });
   }
