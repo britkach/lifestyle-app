@@ -47,3 +47,13 @@ Four recipes saved on Facebook Dec 17–18, 2026, added by the recipe auto-updat
 | Roasted Garlic Parmesan Chicken & Rice Bake (`roasted-garlic-parmesan-chicken-rice-bake`) | (800x893) | image-search: "creamy chicken and rice casserole baking dish" | https://vliet.me/creamy-chicken-rice-casserole/ |
 | Sweet Potato Egg Bake (`sweet-potato-egg-bake`) | (800x1000) | image-search: "sweet potato egg bake breakfast casserole sausage" | https://www.emiliorecipes.com/sweet-potato-egg-casserole/ |
 | Red Wine Braised Beef Pie (`red-wine-braised-beef-pie`) | (800x1215) | image-search: "red wine braised beef cottage pie mashed potatoes" | https://lecoupdegrace.ca/en/recipe/red-wine-braised-beef-shepherds-pie/ |
+
+## Auto-update additions — 2026-12-22
+
+Three recipes saved on Instagram, added by the recipe auto-update job. Same method as above: image-search photo of the dish (not the creator's photo), downloaded, resized to max 800px wide, JPEG quality 82, visually checked, stored as base64 in `data/recipe-photos.ts`. The sweet potato skewers photo had a caption strip along the bottom, cropped off before storing.
+
+| Recipe | File | Source | Source page |
+|---|---|---|---|
+| Honey-Glazed Carrots with Miso Hummus (`honey-glazed-carrots-miso-hummus`) | (800x533) | image-search: "honey glazed roasted carrots white bean hummus platter" | https://www.lakewinds.coop/recipe-collection/feast-favorites/ |
+| Golden Sweet Potato Skewers with Feta, Walnuts & Cranberry Maple (`golden-sweet-potato-skewers`) | (512x588) | image-search: "sweet potato skewers feta walnuts cranberry glaze" | (no page URL returned; image URL: https://i.pinimg.com/originals/35/32/2e/35322e3950f4672f65789d07de169e63.jpg) |
+| Roasted Shredded Brussels Sprouts with Parmesan and Lemon (`roasted-shredded-brussels-sprouts`) | (800x1200) | image-search: "roasted shredded brussels sprouts parmesan lemon" | https://wendypolisi.com/crispy-roasted-shaved-brussels-sprouts/ |
