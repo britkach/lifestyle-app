@@ -11,7 +11,7 @@ export default function Shopping() {
   const groups = Array.from(new Set(items.map((i) => i.group)));
   return (
     <div className="max-w-2xl mx-auto">
-      <h1 className="text-2xl font-bold mb-4">Shopping list</h1>
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-4"><h1 className="text-2xl font-bold">Shopping list</h1><Link href="/plan" className="rounded-full bg-orange-100 text-accent px-3 py-1.5 text-sm font-medium">Cooking plan{selected.length>0?` (${selected.length})`:""}</Link></div>
       {selected.length === 0 ? (
         <p className="text-stone-600">Nothing selected yet. <Link href="/recipes" className="text-accent font-medium">Pick recipes from the library →</Link></p>
       ) : (<>

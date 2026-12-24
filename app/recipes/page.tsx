@@ -15,10 +15,10 @@ export default function Home() {
   const nSel = Object.keys(selections).length;
   return (
     <div>
-      <div className="flex flex-wrap items-center justify-between gap-3 mb-1"><h1 className="text-2xl font-bold">Recipes</h1><div className="flex gap-2"><button onClick={() => window.location.reload()} className="rounded-full bg-accent text-white px-3 py-1.5 text-sm font-medium">Update recipes</button><Link href="/shopping" className="rounded-full bg-orange-100 text-accent px-3 py-1.5 text-sm font-medium">Shopping list{nSel>0?` (${nSel})`:""}</Link></div></div>
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-1"><h1 className="text-2xl font-bold">Recipes</h1><div className="flex gap-2"><button onClick={() => window.location.reload()} className="rounded-full bg-accent text-white px-3 py-1.5 text-sm font-medium">Update recipes</button><Link href="/shopping" className="rounded-full bg-orange-100 text-accent px-3 py-1.5 text-sm font-medium">Shopping list{nSel>0?` (${nSel})`:""}</Link><Link href="/plan" className="rounded-full bg-orange-100 text-accent px-3 py-1.5 text-sm font-medium">Cooking plan{nSel>0?` (${nSel})`:""}</Link></div></div>
       <p className="text-xs text-stone-500 mb-2">New saved posts are scanned every Sunday. Tap Update to load the latest recipes.</p>
       <p className="text-stone-600 mb-4">{recipes.length} recipes imported from your saved Facebook &amp; Instagram posts.
-        {nSel > 0 && <> {nSel} selected — <Link className="text-accent font-medium" href="/shopping">view shopping list →</Link></>}</p>
+        {nSel > 0 && <> {nSel} selected — <Link className="text-accent font-medium" href="/shopping">view shopping list →</Link> · <Link className="text-accent font-medium" href="/plan">cooking plan →</Link></>}</p>
       <div className="flex flex-wrap gap-2 mb-5">
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search recipes or ingredients…"
           className="flex-1 min-w-52 rounded-xl border border-stone-300 bg-white px-3 py-2" />
