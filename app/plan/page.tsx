@@ -91,9 +91,21 @@ export default function Plan() {
                     <span className="rounded-full bg-orange-50 text-accent px-2 py-0.5 text-xs font-medium mr-2">
                       {KIND_LABEL[e.kind]}
                     </span>
+                    {e.durationLabel && (
+                      <span className="rounded-full bg-stone-100 text-stone-600 px-2 py-0.5 text-xs font-medium mr-2">
+                        ⏱ {e.durationLabel}
+                      </span>
+                    )}
                     {e.recipeTitle && <strong>{e.recipeTitle}: </strong>}
                     {e.text}
-                    {e.estimated && <span className="text-stone-400"> (time estimated)</span>}
+                    {e.amounts && e.amounts.length > 0 && (
+                      <span className="block mt-1 font-medium text-stone-700">
+                        {e.amounts.join(" · ")}
+                      </span>
+                    )}
+                    {e.tip && (
+                      <span className="block mt-0.5 text-xs italic text-stone-400">{e.tip}</span>
+                    )}
                   </span>
                 </li>
               ))}
