@@ -57,9 +57,9 @@ export default function Plan() {
             ))}
           </div>
 
-          {plan.ovenGroups.length > 0 && (
+          {(plan.ovenGroups.length > 0 || plan.notes.length > 0) && (
             <section className="rounded-2xl bg-white border border-stone-200 p-4 mb-6">
-              <h2 className="font-semibold mb-2">Oven plan</h2>
+              <h2 className="font-semibold mb-2">{plan.ovenGroups.length > 0 ? "Oven plan" : "Plan"}</h2>
               <ul className="space-y-1.5 text-sm text-stone-700">
                 {plan.ovenGroups.map((g) => (
                   <li key={g.tempF}>
