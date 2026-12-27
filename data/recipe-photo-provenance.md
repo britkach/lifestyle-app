@@ -57,3 +57,11 @@ Three recipes saved on Instagram, added by the recipe auto-update job. Same meth
 | Honey-Glazed Carrots with Miso Hummus (`honey-glazed-carrots-miso-hummus`) | (800x533) | image-search: "honey glazed roasted carrots white bean hummus platter" | https://www.lakewinds.coop/recipe-collection/feast-favorites/ |
 | Golden Sweet Potato Skewers with Feta, Walnuts & Cranberry Maple (`golden-sweet-potato-skewers`) | (512x588) | image-search: "sweet potato skewers feta walnuts cranberry glaze" | (no page URL returned; image URL: https://i.pinimg.com/originals/35/32/2e/35322e3950f4672f65789d07de169e63.jpg) |
 | Roasted Shredded Brussels Sprouts with Parmesan and Lemon (`roasted-shredded-brussels-sprouts`) | (800x1200) | image-search: "roasted shredded brussels sprouts parmesan lemon" | https://wendypolisi.com/crispy-roasted-shaved-brussels-sprouts/ |
+
+## Auto-update additions — 2026-12-27
+
+One recipe saved on Facebook, added by the recipe auto-update job. Same method as above: image-search photo of the dish (not the creator's photo), downloaded, resized to max 800px wide, JPEG quality 82, visually checked, stored as base64 in `data/recipe-photos-2.ts`.
+
+| Recipe | File | Source | Source page |
+|---|---|---|---|
+| Tuscan Beef & Gnocchi (`tuscan-beef-gnocchi`) | (800x1199) | image-search: "Tuscan ground beef gnocchi creamy spinach parmesan skillet" | (no page URL returned; image URL: https://i.pinimg.com/originals/b0/64/00/b06400600415ad9a727a418ab08b97cc.jpg) |
