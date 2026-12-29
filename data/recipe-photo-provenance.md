@@ -65,3 +65,36 @@ One recipe saved on Facebook, added by the recipe auto-update job. Same method a
 | Recipe | File | Source | Source page |
 |---|---|---|---|
 | Tuscan Beef & Gnocchi (`tuscan-beef-gnocchi`) | (800x1199) | image-search: "Tuscan ground beef gnocchi creamy spinach parmesan skillet" | (no page URL returned; image URL: https://i.pinimg.com/originals/b0/64/00/b06400600415ad9a727a418ab08b97cc.jpg) |
+
+## Skipped-recipe extraction additions — 2026-12-29
+
+26 recipes extracted from the 41 skipped candidates of the 2026-12-10 scan (Brian approved 2026-12-29; staged locally awaiting push approval, not live). Same photo method as above: image-search photo of the dish/drink (not the creator's photo), downloaded, resized to max 800px wide, JPEG quality 82, visually checked on a contact sheet, stored as base64 in `data/recipe-photos-3.ts` (first 13) and `data/recipe-photos-4.ts` (last 13) to keep push size manageable; `app/api/recipe-photo/[id]/route.ts` merges all four photo files.
+
+| Recipe | File | Source | Source page |
+|---|---|---|---|
+| Mezcal & Aperol Cocktail (`mezcal-and-aperol-cocktail`) | (720x1080) | image-search: "mezcal aperol grapefruit cocktail tajin rim" | (no page URL returned; image URL: https://itp.mediavine.com/video-poster/720x1280/https://thumbnails.scriptwrapper.com/9480/IJNszUWZom6Mea4Cyhk3) |
+| Smoked Cinnamon Old-Fashioned (`smoked-cinnamon-old-fashioned`) | (683x1024) | image-search: "smoked cinnamon old fashioned cocktail" | https://kitchensubstitute.com/old-fashioned-cocktails/ |
+| Orange Sauce, San Jose Style (`orange-sauce-san-jose-style`) | (800x800) | image-search: "orange sauce bowl vietnamese dipping sauce" | https://www.savorysweetspoon.com/nuoc-cham/ |
+| Frozen Tropical Margarita (`frozen-tropical-margarita`) | (800x800) | image-search: "frozen margarita tropical cocktail" | https://teresasrecipes.com/recipe/frozen-mango-margarita |
+| Tequila Old Fashioned (`tequila-old-fashioned`) | (800x1200) | image-search: "tequila old fashioned cocktail orange peel" | https://fruitonix.com/8-tequila-cocktails-worth-trying-this-weekend/ |
+| Mezcal Smash (`mezcal-smash`) | (800x524) | image-search: "mezcal smash cocktail basil" | https://clubambiance.eu/en/ingredients/L/lemon-juice-m381 |
+| Zapatero (Mezcal Bourbon Old Fashioned) (`zapatero-mezcal-bourbon-old-fashioned`) | (800x450) | image-search: "mezcal old fashioned cocktail cinnamon" | https://adidas-sport-shorts.blogspot.com/2018/12/mezcal-old-fashioned.html |
+| Sleeping Lotus (`sleeping-lotus`) | (340x270) | image-search: "tiki cocktail coupe lime" | https://www.etsy.com/listing/1585470963/trader-vics-famous-bar-quote-wooden-sign |
+| Water Lily (`water-lily`) | (800x1000) | image-search: "water lily cocktail coupe lemon twist" | https://its-a-drink.de/water-lily-cocktail-gin-and-violet-liqueur/ |
+| Oreo McFlurry Creami (`oreo-mcflurry-creami-minnyhustlers`) | (800x600) | image-search: "oreo mcflurry ice cream cup" | https://www.mcdonalds.com.pe/restaurantes/lima/benavides-aurora-bau/pedidos/pide-y-retira/postres |
+| Clover Club (`clover-club`) | (640x800) | image-search: "clover club cocktail raspberry coupe" | https://cocktailkompasset.dk/ingredienser/lemon |
+| Champs Élysées (`champs-elysees`) | (800x600) | image-search: "champs elysees cognac cocktail coupe" | https://thedailybourbon.com/how-to-make-a-champs-elysees/ |
+| Nor'Easter Highball (`noreaster-highball`) | (800x1199) | image-search: "whiskey ginger highball cocktail lime" | https://www.garnishwithlemon.com/ginger-whiskey-cocktail/ |
+| Cinnamon Maple Whiskey Sour (`cinnamon-maple-whiskey-sour`) | (800x1000) | image-search: "cinnamon maple whiskey sour cocktail" | https://angelinarecipes.com/vanilla-cinnamon-maple-whiskey-sour/ |
+| Thanksgiving Pickle Dip (`thanksgiving-pickle-dip`) | (800x661) | image-search: "dill pickle dip bowl crackers" | https://flavorswelove.com/22-game-day-dip-recipes-that-steal-the-show/ |
+| Gin Basil Smash (`gin-basil-smash`) | (800x533) | image-search: "gin basil smash cocktail" | https://pourmoreinto.life/sv/drinkar/gin-basil-smash/ |
+| Best Pizza Dough (`best-pizza-dough`) | (800x600) | image-search: "pizza dough balls proofing tray" | https://www.outdoorchef.com/magazin/fragen-tipps/neapolitanischer-pizzateig/ |
+| Whiskey Peach Smash (`whiskey-peach-smash`) | (800x1000) | image-search: "whiskey peach smash cocktail mint" | https://expertcocktails.com/recipes |
+| El Diablo (`el-diablo`) | (800x600) | image-search: "el diablo cocktail tequila cassis ginger beer" | https://whatcanipour.com/recipes/el-diablo |
+| Frenchie (`frenchie`) | (800x800) | image-search: "frenchie cocktail gin grapefruit coupe" | https://www.drinksimplicity.com/gin-no-3-recipes/2026/5/26/the-frenchie |
+| Oaxacanite (`oaxacanite`) | (800x533) | image-search: "mezcal cocktail coupe lime" | https://www.cocktail-me.fr/mezcal-margarita.html |
+| Ninja Creami Mango Sorbet (`ninja-creami-mango-sorbet`) | (800x1200) | image-search: "mango sorbet scoop bowl" | https://www.connoisseurusveg.com/creamy-mango-sorbet/ |
+| Air Fried Garlic Parmesan Chicken Skewers (`air-fried-garlic-parmesan-chicken-skewers`) | (800x800) | image-search: "garlic parmesan chicken skewers air fryer" | https://recipemaestro.com/air-fryer-garlic-parmesan-chicken-skewers/print/10228/ |
+| Roasted Feta Tomato Soup (`roasted-feta-tomato-soup`) | (800x602) | image-search: "roasted feta tomato soup bowl" | https://theplantbasedschool.com/roasted-tomato-soup/ |
+| Crispy Potato Stacks with Garlic Herb Butter (`crispy-potato-stacks-garlic-herb-butter`) | (800x1000) | image-search: "crispy potato stacks muffin tin garlic butter" | https://dishicious.com/potato-stacks-garlic-herb-butter/ |
+| Cranberry Gold Rush (`cranberry-gold-rush`) | (650x975) | image-search: "cranberry bourbon gold rush cocktail" | https://dreeborba.blogspot.com/2021/05/christmas-bourbon-drinks-bourbon.html |

@@ -2483,5 +2483,1411 @@
       "Fold in the 1/4 cup Parmesan and 2 cups chopped spinach and simmer gently 3-5 minutes, until the spinach has wilted and the sauce is creamy. Taste and add salt if it needs it.",
       "Divide into 6 equal servings and finish each with a little extra Parmesan."
     ]
+  },
+  {
+    "id": "mezcal-and-aperol-cocktail",
+    "title": "Mezcal & Aperol Cocktail",
+    "platform": "instagram",
+    "author": "bevsbybeverly",
+    "sourceUrl": "https://www.instagram.com/reel/CinoFDcpoz0/",
+    "image": "/api/recipe-photo/mezcal-and-aperol-cocktail",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 1.5,
+        "unit": "oz",
+        "item": "mezcal"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "Aperol"
+      },
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": "fresh grapefruit juice"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "fresh lemon juice"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "agave"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "Tajin",
+        "note": "for rimming the glass"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ice",
+        "note": "for serving"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "grapefruit wedge",
+        "note": "garnish shown in video"
+      }
+    ],
+    "steps": [
+      "Moisten the rim of a glass with a lemon wedge and coat it with Tajin.",
+      "Add the mezcal, Aperol, grapefruit juice, lemon juice, and agave to a cocktail shaker.",
+      "Shake, then strain into the prepared glass filled with ice.",
+      "Garnish with a grapefruit wedge."
+    ]
+  },
+  {
+    "id": "smoked-cinnamon-old-fashioned",
+    "title": "Smoked Cinnamon Old-Fashioned",
+    "platform": "instagram",
+    "author": "chandler.dinardo",
+    "sourceUrl": "https://www.instagram.com/reel/Cks81G8A2sm/",
+    "image": "/api/recipe-photo/smoked-cinnamon-old-fashioned",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": "Oak & Eden Wheat & Honey Bourbon"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "maple syrup"
+      },
+      {
+        "quantity": 1,
+        "unit": "bar spoon",
+        "item": "Luxardo cherry liqueur"
+      },
+      {
+        "quantity": null,
+        "unit": "dashes",
+        "item": "bitters",
+        "note": "3-4 dashes"
+      },
+      {
+        "quantity": 1,
+        "unit": "",
+        "item": "cinnamon stick"
+      },
+      {
+        "quantity": 1,
+        "unit": "",
+        "item": "orange peel"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ice",
+        "note": "for stirring and serving"
+      }
+    ],
+    "steps": [
+      "Combine the bourbon, maple syrup, Luxardo cherry liqueur, and bitters in a mixing glass with ice.",
+      "Stir with a bar spoon to mix and chill.",
+      "Strain into a rocks glass filled with ice.",
+      "Garnish with the cinnamon stick and orange peel."
+    ]
+  },
+  {
+    "id": "orange-sauce-san-jose-style",
+    "title": "Orange Sauce, San Jose Style",
+    "platform": "instagram",
+    "author": "foodiligence",
+    "sourceUrl": "https://www.instagram.com/reel/DY5YKU4J_a-/",
+    "image": "/api/recipe-photo/orange-sauce-san-jose-style",
+    "category": "side",
+    "servings": null,
+    "ingredients": [
+      {
+        "quantity": 3,
+        "unit": "",
+        "item": "roma tomatoes"
+      },
+      {
+        "quantity": 16,
+        "unit": "cloves",
+        "item": "garlic",
+        "note": "16 or more"
+      },
+      {
+        "quantity": 1,
+        "unit": "",
+        "item": "onion"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "vegetable oil",
+        "note": "divided"
+      },
+      {
+        "quantity": 2,
+        "unit": "",
+        "item": "guajillo chillies"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "cup",
+        "item": "arbol chillies"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "cup",
+        "item": "water"
+      },
+      {
+        "quantity": 0.33,
+        "unit": "cup",
+        "item": "apple cider vinegar"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "salt",
+        "note": "to taste"
+      }
+    ],
+    "steps": [
+      "Cut up the tomatoes and onion, then broil them with the garlic for 10 minutes until charred, flipping halfway through.",
+      "Meanwhile, remove the stems and seeds from the chillies and toast them over medium-low heat until tender.",
+      "Put the toasted chillies in a blender with the water and apple cider vinegar and let them sit for 10 minutes.",
+      "Blend on high for 1 minute, then switch to low while incorporating the oil.",
+      "Add the broiled tomatoes, onion, and garlic and blend on high until smooth.",
+      "Season with salt to taste, then refrigerate overnight so the flavors mellow before serving."
+    ]
+  },
+  {
+    "id": "frozen-tropical-margarita",
+    "title": "Frozen Tropical Margarita",
+    "platform": "instagram",
+    "author": "join_jules",
+    "sourceUrl": "https://www.instagram.com/reel/Ch7tIV2p-Kb/",
+    "image": "/api/recipe-photo/frozen-tropical-margarita",
+    "category": "cocktail",
+    "servings": "2 drinks",
+    "ingredients": [
+      {
+        "quantity": 4,
+        "unit": "oz",
+        "item": "tequila"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "frozen pineapple"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "frozen mango"
+      },
+      {
+        "quantity": 1.5,
+        "unit": "oz",
+        "item": "lime juice"
+      },
+      {
+        "quantity": 1.5,
+        "unit": "oz",
+        "item": "Cointreau"
+      },
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": "passion fruit liqueur"
+      },
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": "simple syrup"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "salt and Tajin",
+        "note": "for rimming the glasses"
+      }
+    ],
+    "steps": [
+      "Add the tequila, frozen pineapple, frozen mango, lime juice, Cointreau, passion fruit liqueur, and simple syrup to a blender.",
+      "Blend until smooth.",
+      "Divide between two glasses rimmed with salt and Tajin, or pour into one large rimmed glass.",
+      "Garnish and serve."
+    ]
+  },
+  {
+    "id": "tequila-old-fashioned",
+    "title": "Tequila Old Fashioned",
+    "platform": "instagram",
+    "author": "la.tequilana",
+    "sourceUrl": "https://www.instagram.com/reel/CjY_PFNA_59/",
+    "image": "/api/recipe-photo/tequila-old-fashioned",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": "aged tequila",
+        "note": "reposado, añejo, or extra añejo"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "agave nectar"
+      },
+      {
+        "quantity": 3,
+        "unit": "dashes",
+        "item": "bitters"
+      },
+      {
+        "quantity": 1,
+        "unit": "",
+        "item": "orange peel",
+        "note": "for garnish"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ice",
+        "note": "for stirring, plus a large cube for serving"
+      }
+    ],
+    "steps": [
+      "Add the aged tequila, agave nectar, and bitters to a mixing glass.",
+      "Fill with ice and stir; do not shake.",
+      "Strain over a large ice cube in a rocks glass.",
+      "Express the orange peel over the drink and drop it in as garnish."
+    ]
+  },
+  {
+    "id": "mezcal-smash",
+    "title": "Mezcal Smash",
+    "platform": "instagram",
+    "author": "likeablecocktails",
+    "sourceUrl": "https://www.instagram.com/reel/ChAiRVRAgQZ/",
+    "image": "/api/recipe-photo/mezcal-smash",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": "mezcal"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "Aperol"
+      },
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": "grapefruit juice"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "lime juice"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "simple syrup"
+      },
+      {
+        "quantity": 4,
+        "unit": "leaves",
+        "item": "basil",
+        "note": "plus more for garnish"
+      }
+    ],
+    "steps": [
+      "Add the mezcal, Aperol, grapefruit juice, lime juice, simple syrup, and basil leaves to a cocktail shaker.",
+      "Shake vigorously.",
+      "Strain into a glass and garnish with basil."
+    ]
+  },
+  {
+    "id": "zapatero-mezcal-bourbon-old-fashioned",
+    "title": "Zapatero (Mezcal Bourbon Old Fashioned)",
+    "platform": "instagram",
+    "author": "luifern",
+    "sourceUrl": "https://www.instagram.com/reel/CkBXmv7p57N/",
+    "image": "/api/recipe-photo/zapatero-mezcal-bourbon-old-fashioned",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 1.5,
+        "unit": "oz",
+        "item": "mezcal"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "bourbon"
+      },
+      {
+        "quantity": 2,
+        "unit": "barspoons",
+        "item": "orgeat"
+      },
+      {
+        "quantity": 1,
+        "unit": "dash",
+        "item": "Angostura bitters"
+      },
+      {
+        "quantity": 1,
+        "unit": "dash",
+        "item": "chocolate bitters"
+      },
+      {
+        "quantity": 1,
+        "unit": "",
+        "item": "orange peel"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "freshly grated cinnamon",
+        "note": "for garnish, shown on screen"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ice",
+        "note": "for stirring, plus a large cube for serving"
+      }
+    ],
+    "steps": [
+      "Add the mezcal, bourbon, orgeat, Angostura bitters, and chocolate bitters to a mixing glass.",
+      "Add ice and stir until nicely chilled and diluted.",
+      "Strain over a large ice cube in a rocks glass.",
+      "Express the orange peel over the top and add it as garnish, then grate fresh cinnamon over the drink."
+    ]
+  },
+  {
+    "id": "sleeping-lotus",
+    "title": "Sleeping Lotus",
+    "platform": "instagram",
+    "author": "luifern",
+    "sourceUrl": "https://www.instagram.com/reel/CjBy_tVPpEw/",
+    "image": "/api/recipe-photo/sleeping-lotus",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": "dry gin"
+      },
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": "orgeat"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "lemon juice"
+      },
+      {
+        "quantity": 2,
+        "unit": "dashes",
+        "item": "orange bitters"
+      },
+      {
+        "quantity": 10,
+        "unit": "leaves",
+        "item": "mint"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ice",
+        "note": "for shaking, plus pebbled ice for serving"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "mint sprig and edible orchid",
+        "note": "garnish shown in video"
+      }
+    ],
+    "steps": [
+      "Add the gin, orgeat, lemon juice, orange bitters, and mint leaves to a shaker tin.",
+      "Add ice and shake until chilled and diluted.",
+      "Pour into a tall highball glass and fill with pebbled ice.",
+      "Garnish with a mint sprig and an edible orchid."
+    ]
+  },
+  {
+    "id": "water-lily",
+    "title": "Water Lily",
+    "platform": "instagram",
+    "author": "luifern",
+    "sourceUrl": "https://www.instagram.com/reel/ChCynv1F1On/",
+    "image": "/api/recipe-photo/water-lily",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "creme de violette"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "Cointreau"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "lemon juice"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "gin"
+      },
+      {
+        "quantity": 1,
+        "unit": "",
+        "item": "lemon peel"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ice",
+        "note": "for shaking"
+      }
+    ],
+    "steps": [
+      "Add the creme de violette, Cointreau, lemon juice, and gin to a shaker tin.",
+      "Add ice, seal, and shake until chilled and diluted.",
+      "Strain into a chilled coupe glass.",
+      "Express the lemon peel over the top and garnish with it."
+    ]
+  },
+  {
+    "id": "oreo-mcflurry-creami-minnyhustlers",
+    "title": "Oreo McFlurry Creami",
+    "platform": "instagram",
+    "author": "minnyhustlers",
+    "sourceUrl": "https://www.instagram.com/reel/DC0EHgmsd6l/",
+    "image": "/api/recipe-photo/oreo-mcflurry-creami-minnyhustlers",
+    "category": "dessert",
+    "servings": "1 pint",
+    "ingredients": [
+      {
+        "quantity": 1,
+        "unit": "bottle",
+        "item": "vanilla Fairlife Core Power protein drink",
+        "note": "about 3/4 goes in the base; the rest is added before respinning"
+      },
+      {
+        "quantity": 1,
+        "unit": "scoop",
+        "item": "Bowmar Vanilla Bean protein powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "sugar-free vanilla Jell-O"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "mini Oreos",
+        "note": "mix-in; amount not specified in source"
+      }
+    ],
+    "steps": [
+      "Pour about three-quarters of the vanilla Core Power into a Ninja Creami pint.",
+      "Add the protein powder and sugar-free vanilla Jell-O and mix well (the creator uses a handheld frother).",
+      "Seal the pint and freeze overnight.",
+      "Process the frozen pint on the Light Ice Cream setting.",
+      "Top with the remaining Core Power and run Re-Spin.",
+      "Make a hole in the center, add the mini Oreos, and run Mix-In."
+    ],
+    "notes": "Similar title to the existing Oreo McFlurry Creami from @ninjacreamidelights already in the app — flag for parent dedupe. This version's base is 1 bottle vanilla Fairlife Core Power, 1 scoop Bowmar Vanilla Bean protein, and 1 tbsp sugar-free vanilla Jell-O, with mini Oreos as a mix-in (amount not specified in source)."
+  },
+  {
+    "id": "clover-club",
+    "title": "Clover Club",
+    "platform": "instagram",
+    "author": "my_cocktail_bible",
+    "sourceUrl": "https://www.instagram.com/reel/Cgj8zX_Abx-/",
+    "image": "/api/recipe-photo/clover-club",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 50,
+        "unit": "ml",
+        "item": "London Dry gin"
+      },
+      {
+        "quantity": 25,
+        "unit": "ml",
+        "item": "fresh lemon juice"
+      },
+      {
+        "quantity": 3,
+        "unit": "",
+        "item": "fresh raspberries",
+        "note": "muddled, plus more for garnish"
+      },
+      {
+        "quantity": 12.5,
+        "unit": "ml",
+        "item": "simple syrup"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "egg white",
+        "note": "amount not specified in source"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ice",
+        "note": "for the second shake"
+      }
+    ],
+    "steps": [
+      "Muddle the raspberries in a mixing glass or shaker.",
+      "Add the gin, lemon juice, simple syrup, and egg white.",
+      "Dry shake without ice to emulsify the egg white.",
+      "Add ice and shake again to chill and dilute.",
+      "Strain into a coupe glass and garnish with raspberries."
+    ]
+  },
+  {
+    "id": "champs-elysees",
+    "title": "Champs Élysées",
+    "platform": "instagram",
+    "author": "notjustabartender",
+    "sourceUrl": "https://www.instagram.com/reel/Cktngtqrp65/",
+    "image": "/api/recipe-photo/champs-elysees",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 1.5,
+        "unit": "oz",
+        "item": "cognac"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "lemon juice"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "green Chartreuse"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "simple syrup"
+      },
+      {
+        "quantity": 1,
+        "unit": "dash",
+        "item": "Angostura bitters"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "lemon twist",
+        "note": "for garnish"
+      }
+    ],
+    "steps": [
+      "Put the cognac, lemon juice, Chartreuse, simple syrup, and bitters in a shaker with ice.",
+      "Shake hard until well chilled, then double-strain into a coupe glass.",
+      "Finish with a lemon twist."
+    ]
+  },
+  {
+    "id": "noreaster-highball",
+    "title": "Nor'Easter Highball",
+    "platform": "instagram",
+    "author": "philsdrinks",
+    "sourceUrl": "https://www.instagram.com/reel/CkoFm5vMqpR/",
+    "image": "/api/recipe-photo/noreaster-highball",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 60,
+        "unit": "ml",
+        "item": "bourbon whiskey"
+      },
+      {
+        "quantity": 30,
+        "unit": "ml",
+        "item": "lime juice"
+      },
+      {
+        "quantity": 22.5,
+        "unit": "ml",
+        "item": "maple syrup"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ginger beer",
+        "note": "to top"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "lime wheel",
+        "note": "for garnish"
+      }
+    ],
+    "steps": [
+      "Add the bourbon, lime juice, and maple syrup to a highball glass filled with ice cubes.",
+      "Top with ginger beer and stir gently to combine.",
+      "Garnish with a lime wheel."
+    ]
+  },
+  {
+    "id": "cinnamon-maple-whiskey-sour",
+    "title": "Cinnamon Maple Whiskey Sour",
+    "platform": "instagram",
+    "author": "queenbeemixology",
+    "sourceUrl": "https://www.instagram.com/reel/CkjGnKbg3si/",
+    "image": "/api/recipe-photo/cinnamon-maple-whiskey-sour",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": "bourbon"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "fresh lemon juice"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "maple syrup"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ground cinnamon",
+        "note": "a pinch, plus extra for dusting"
+      }
+    ],
+    "steps": [
+      "Combine the bourbon, lemon juice, maple syrup, and a pinch of cinnamon in a shaker with ice.",
+      "Shake until chilled, then pour over fresh ice in a glass.",
+      "Dust a little more cinnamon over the top."
+    ]
+  },
+  {
+    "id": "thanksgiving-pickle-dip",
+    "title": "Thanksgiving Pickle Dip",
+    "platform": "instagram",
+    "author": "rileysstupidrecipes",
+    "sourceUrl": "https://www.instagram.com/reel/DRGDOR5EfQR/",
+    "image": "/api/recipe-photo/thanksgiving-pickle-dip",
+    "category": "side",
+    "servings": null,
+    "ingredients": [
+      {
+        "quantity": 1.5,
+        "unit": "cups",
+        "item": "nonfat Greek yogurt"
+      },
+      {
+        "quantity": 8,
+        "unit": "oz",
+        "item": "whipped cream cheese"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "cup",
+        "item": "sour cream"
+      },
+      {
+        "quantity": 1.5,
+        "unit": "cups",
+        "item": "chopped dill pickle"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "cup",
+        "item": "crumbled bacon"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "chopped dill"
+      },
+      {
+        "quantity": 1,
+        "unit": "",
+        "item": "small shallot",
+        "note": "diced"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "crushed red pepper"
+      },
+      {
+        "quantity": 4,
+        "unit": "oz",
+        "item": "shredded sharp cheddar"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "chipotle hot sauce"
+      },
+      {
+        "quantity": 1,
+        "unit": "packet",
+        "item": "ranch powder"
+      }
+    ],
+    "steps": [
+      "Stir the Greek yogurt, whipped cream cheese, and sour cream together until smooth.",
+      "Fold in the pickles, bacon, dill, shallot, cheddar, crushed red pepper, chipotle hot sauce, and ranch powder.",
+      "Chill in the fridge so the flavors meld, then serve with chips."
+    ]
+  },
+  {
+    "id": "gin-basil-smash",
+    "title": "Gin Basil Smash",
+    "platform": "instagram",
+    "author": "the_cocktail_bible",
+    "sourceUrl": "https://www.instagram.com/reel/CikyPeENHJT/",
+    "image": "/api/recipe-photo/gin-basil-smash",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 60,
+        "unit": "ml",
+        "item": "gin"
+      },
+      {
+        "quantity": 30,
+        "unit": "ml",
+        "item": "fresh lemon juice"
+      },
+      {
+        "quantity": 20,
+        "unit": "ml",
+        "item": "sugar syrup"
+      },
+      {
+        "quantity": 12,
+        "unit": "",
+        "item": "basil leaves"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "basil leaf",
+        "note": "for garnish"
+      }
+    ],
+    "steps": [
+      "Muddle the basil leaves in a shaker to release their oils.",
+      "Add the gin, lemon juice, and sugar syrup, then fill with ice and shake well.",
+      "Strain into a serving glass and garnish with a fresh basil leaf."
+    ]
+  },
+  {
+    "id": "best-pizza-dough",
+    "title": "Best Pizza Dough",
+    "platform": "instagram",
+    "author": "thebkydpalate",
+    "sourceUrl": "https://www.instagram.com/reel/DAtNgkVxhvm/",
+    "image": "/api/recipe-photo/best-pizza-dough",
+    "category": "baking",
+    "servings": "8 dough balls (9.5 oz each)",
+    "ingredients": [
+      {
+        "quantity": 765,
+        "unit": "g",
+        "item": "room-temperature water",
+        "note": "27 oz; weigh the water rather than measuring by volume"
+      },
+      {
+        "quantity": 6,
+        "unit": "g",
+        "item": "active dry yeast",
+        "note": "2 tsp"
+      },
+      {
+        "quantity": 1275,
+        "unit": "g",
+        "item": "bread flour",
+        "note": "45 oz"
+      },
+      {
+        "quantity": 78,
+        "unit": "g",
+        "item": "olive oil",
+        "note": "1/3 cup"
+      },
+      {
+        "quantity": 23,
+        "unit": "g",
+        "item": "salt",
+        "note": "4 tsp"
+      },
+      {
+        "quantity": 16,
+        "unit": "g",
+        "item": "sugar or honey",
+        "note": "4 tsp"
+      }
+    ],
+    "steps": [
+      "In a stand mixer, combine the water and yeast to hydrate, then add the olive oil.",
+      "Mix in a few scoops of the flour first, then the sugar or honey, followed by more flour.",
+      "Once mostly incorporated, add the remaining flour and finally the salt, and mix until the dough comes together stretchy and smooth.",
+      "Transfer to a greased large container, cover, and refrigerate at least 12 hours to bulk ferment (24-72 hours total).",
+      "Divide into 9.5 oz pieces, shape each into a ball, and return to the fridge in a container to ferment a couple more days before stretching and topping."
+    ]
+  },
+  {
+    "id": "whiskey-peach-smash",
+    "title": "Whiskey Peach Smash",
+    "platform": "instagram",
+    "author": "theeducatedbarfly",
+    "sourceUrl": "https://www.instagram.com/reel/CiIMqckDDBm/",
+    "image": "/api/recipe-photo/whiskey-peach-smash",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": "bourbon"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "simple syrup"
+      },
+      {
+        "quantity": 2,
+        "unit": "",
+        "item": "peach slices",
+        "note": "plus one more for garnish"
+      },
+      {
+        "quantity": 4,
+        "unit": "",
+        "item": "lemon wedges"
+      },
+      {
+        "quantity": 4,
+        "unit": "",
+        "item": "mint leaves",
+        "note": "4-5 leaves, plus a sprig for garnish"
+      }
+    ],
+    "steps": [
+      "Muddle the peach slices, lemon wedges, and mint with the simple syrup in a shaker.",
+      "Add the bourbon and ice, then shake well.",
+      "Double-strain over fresh ice in a double old fashioned glass and garnish with a peach slice and mint sprig."
+    ]
+  },
+  {
+    "id": "el-diablo",
+    "title": "El Diablo",
+    "platform": "instagram",
+    "author": "theprincecorner",
+    "sourceUrl": "https://www.instagram.com/reel/Ci-D6ZXAxUP/",
+    "image": "/api/recipe-photo/el-diablo",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 1.5,
+        "unit": "oz",
+        "item": "reposado tequila",
+        "note": "45 ml"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "crème de cassis",
+        "note": "15 ml"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "fresh lime juice",
+        "note": "15 ml"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ginger ale or ginger beer",
+        "note": "to top"
+      }
+    ],
+    "steps": [
+      "Shake the tequila, crème de cassis, and lime juice over ice.",
+      "Strain into a glass over fresh ice.",
+      "Top with ginger ale or ginger beer and garnish."
+    ]
+  },
+  {
+    "id": "frenchie",
+    "title": "Frenchie",
+    "platform": "instagram",
+    "author": "theprincecorner",
+    "sourceUrl": "https://www.instagram.com/reel/Cj5W6TaAnHg/",
+    "image": "/api/recipe-photo/frenchie",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": "London dry gin",
+        "note": "60 ml"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": "elderflower liqueur",
+        "note": "15 ml"
+      },
+      {
+        "quantity": 2.5,
+        "unit": "oz",
+        "item": "grapefruit juice",
+        "note": "75 ml"
+      }
+    ],
+    "steps": [
+      "Combine the gin, elderflower liqueur, and grapefruit juice in a shaker with ice.",
+      "Shake well, then strain into a glass over fresh ice.",
+      "Garnish and serve."
+    ]
+  },
+  {
+    "id": "oaxacanite",
+    "title": "Oaxacanite",
+    "platform": "instagram",
+    "author": "thirstywhale_",
+    "sourceUrl": "https://www.instagram.com/reel/CmpoD1fDCeZ/",
+    "image": "/api/recipe-photo/oaxacanite",
+    "category": "cocktail",
+    "servings": "1 drink",
+    "ingredients": [
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": "mezcal"
+      },
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": "tequila",
+        "note": "blanco"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "honey syrup",
+        "note": "3:1 honey to water"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "fresh lime juice"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "tsp",
+        "item": "Angostura bitters"
+      },
+      {
+        "quantity": 1,
+        "unit": "",
+        "item": "grapefruit peel",
+        "note": "expressed into the shaker for a regal shake"
+      }
+    ],
+    "steps": [
+      "Add the bitters, lime juice, honey syrup, tequila, and mezcal to a shaker.",
+      "Express the grapefruit peel over the shaker and drop it in, add ice, and shake (a regal shake).",
+      "Strain into a frozen coupe glass."
+    ]
+  },
+  {
+    "id": "ninja-creami-mango-sorbet",
+    "title": "Ninja Creami Mango Sorbet",
+    "platform": "instagram",
+    "author": "unboundwellness",
+    "sourceUrl": "https://www.instagram.com/reel/C72SNxfPS_j/",
+    "image": "/api/recipe-photo/ninja-creami-mango-sorbet",
+    "category": "dessert",
+    "servings": "2 servings",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "cups",
+        "item": "cubed Ataulfo mango",
+        "note": "enough to sit just below the Creami fill line"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "cup",
+        "item": "orange juice",
+        "note": "plus 2 tbsp extra for respinning"
+      }
+    ],
+    "steps": [
+      "Put the cubed mango in the Ninja Creami container, keeping it a little below the fill line, and add the orange juice to just below the fill line.",
+      "Lid the container and freeze flat and upright for 24 hours.",
+      "Set the frozen cup in the outer bowl, lock the lid, and spin once on the sorbet setting.",
+      "Make a well in the center, add a splash of the extra orange juice, and respin; repeat 2-3 times total, adding juice as needed, until creamy.",
+      "Scoop and serve; level any leftovers flat, refreeze, and respin before serving again."
+    ]
+  },
+  {
+    "id": "air-fried-garlic-parmesan-chicken-skewers",
+    "title": "Air Fried Garlic Parmesan Chicken Skewers",
+    "platform": "instagram",
+    "author": "badbatchbaking",
+    "sourceUrl": "https://www.instagram.com/reel/CucYPaHNfcK/",
+    "image": "/api/recipe-photo/air-fried-garlic-parmesan-chicken-skewers",
+    "category": "dinner",
+    "servings": "6 skewers",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "lb",
+        "item": "chicken tenders, thighs, or breast"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "stick",
+        "item": "butter",
+        "note": "for garlic parmesan sauce"
+      },
+      {
+        "quantity": 9,
+        "unit": "cloves",
+        "item": "garlic, minced",
+        "note": "8-10 cloves"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "cup",
+        "item": "grated parmesan",
+        "note": "plus extra to finish"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "hot sauce",
+        "note": "more if desired"
+      },
+      {
+        "quantity": 2,
+        "unit": "tsp",
+        "item": "red pepper flakes"
+      },
+      {
+        "quantity": 0.333,
+        "unit": "cup",
+        "item": "fresh parsley, minced"
+      },
+      {
+        "quantity": 2,
+        "unit": "tsp",
+        "item": "paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "onion powder"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "tsp",
+        "item": "black pepper"
+      }
+    ],
+    "steps": [
+      "Soak wooden skewers in water at least 30 minutes. Mix the paprika, garlic powder, onion powder, salt, and pepper.",
+      "Cut chicken into roughly 3-inch pieces, toss with olive oil and the seasoning mix until coated, then thread tightly onto skewers with no gaps; trim skewer ends if needed to fit the air fryer.",
+      "Warm butter and garlic together until the butter is partly melted, then whisk in red pepper flakes, hot sauce, parsley, and parmesan. Set aside one-third for basting during cooking and keep the rest clean for finishing.",
+      "Air fry 2-3 skewers at a time at 400°F for 5 minutes. Flip, baste with the cooking portion of sauce, and cook 2 more minutes.",
+      "Flip again, baste once more, and cook 5-6 minutes longer, until the chicken reaches 165°F inside (12-14 minutes total).",
+      "Finish with the reserved clean sauce and a sprinkle of extra parmesan before serving."
+    ]
+  },
+  {
+    "id": "roasted-feta-tomato-soup",
+    "title": "Roasted Feta Tomato Soup",
+    "platform": "facebook",
+    "author": "feelgoodfoodie",
+    "sourceUrl": "https://facebook.com/feelgoodfoodie/videos/621472957025131/",
+    "image": "/api/recipe-photo/roasted-feta-tomato-soup",
+    "category": "soup",
+    "servings": null,
+    "ingredients": [
+      {
+        "quantity": 8,
+        "unit": "oz",
+        "item": "feta cheese",
+        "note": "one chunk/block"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "red bell pepper, chopped"
+      },
+      {
+        "quantity": 3,
+        "unit": "whole",
+        "item": "Roma tomatoes, chopped"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "onion, chopped"
+      },
+      {
+        "quantity": 2,
+        "unit": "sprigs",
+        "item": "fresh rosemary"
+      },
+      {
+        "quantity": 1,
+        "unit": "bulb",
+        "item": "garlic",
+        "note": "top sliced off"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "freshly cracked black pepper",
+        "note": "to taste"
+      },
+      {
+        "quantity": 0.25,
+        "unit": "cup",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 4,
+        "unit": "cup",
+        "item": "vegetable broth"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 400°F and line a large baking sheet with parchment.",
+      "Arrange the feta, pepper, tomatoes, onion, rosemary, and garlic bulb on the pan; season with black pepper and drizzle with the olive oil.",
+      "Roast about 45 minutes, until the vegetables are tender and the feta has softened.",
+      "Let the garlic cool enough to handle, then squeeze the roasted cloves into a blender.",
+      "Add the roasted vegetables and feta plus the vegetable broth, and blend about 2 minutes until smooth and creamy.",
+      "Serve warm, ideally with grilled cheese."
+    ]
+  },
+  {
+    "id": "crispy-potato-stacks-garlic-herb-butter",
+    "title": "Crispy Potato Stacks with Garlic Herb Butter",
+    "platform": "instagram",
+    "author": "saltnpepperhere",
+    "sourceUrl": "https://www.instagram.com/reel/DA6NmNqRYZn/",
+    "image": "/api/recipe-photo/crispy-potato-stacks-garlic-herb-butter",
+    "category": "side",
+    "servings": "12-18 stacks",
+    "ingredients": [
+      {
+        "quantity": 0.5,
+        "unit": "cup",
+        "item": "unsalted butter",
+        "note": "114 g"
+      },
+      {
+        "quantity": 3,
+        "unit": "cloves",
+        "item": "garlic, minced"
+      },
+      {
+        "quantity": 3,
+        "unit": "tbsp",
+        "item": "chopped fresh parsley"
+      },
+      {
+        "quantity": 2,
+        "unit": "tsp",
+        "item": "finely chopped fresh thyme leaves"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "kosher salt",
+        "note": "use 2 tsp if Diamond Crystal"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "black pepper",
+        "note": "to taste"
+      },
+      {
+        "quantity": 3,
+        "unit": "lb",
+        "item": "yellow or Yukon Gold potatoes",
+        "note": "1360 g, skin on, sliced 1/16 inch thick"
+      },
+      {
+        "quantity": 15,
+        "unit": "sprigs",
+        "item": "fresh thyme",
+        "note": "12-18 small sprigs, one per muffin cup"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "cup",
+        "item": "grated parmesan",
+        "note": "50 g"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "neutral oil",
+        "note": "for brushing the muffin tin"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "flaky salt",
+        "note": "such as Maldon, to finish"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 375°F and lightly oil the cups of a 12-cup muffin tin (add a 6-cup tin if stretching to 18 shorter stacks).",
+      "Melt the butter and stir in the garlic, parsley, chopped thyme, salt, and black pepper; set aside to cool.",
+      "Slice the unpeeled potatoes about 1/16 inch thick, ideally on a mandoline, and toss the slices in the cooled garlic herb butter.",
+      "Put a thyme sprig in each muffin cup, then layer potato slices from smallest to largest, sprinkling parmesan about one-third and two-thirds of the way up; heap stacks slightly above the rim since they sink as they bake.",
+      "Cover the tin tightly with foil and bake 25 minutes, until a skewer slides easily through a stack.",
+      "Raise the heat to 425°F, remove the foil, and bake 13-15 minutes more until edges are crisp and tops golden.",
+      "Loosen stacks with a skewer, lift out with tongs, and serve upside down with the thyme sprig on top and a pinch of flaky salt."
+    ]
+  },
+  {
+    "id": "cranberry-gold-rush",
+    "title": "Cranberry Gold Rush",
+    "platform": "instagram",
+    "author": "theyankeecowboy",
+    "sourceUrl": "https://www.instagram.com/reel/ClHhVBDvfvH/",
+    "image": "/api/recipe-photo/cranberry-gold-rush",
+    "category": "cocktail",
+    "servings": null,
+    "ingredients": [
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "honey",
+        "note": "for syrup; 1 part"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "water",
+        "note": "for syrup; 1 part"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "fresh cranberries",
+        "note": "for syrup; 1 part"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "sugar",
+        "note": "for rolling the steeped cranberries"
+      },
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": "bourbon",
+        "note": "2 parts"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "cranberry honey syrup",
+        "note": "3/4 part, from above"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": "fresh lemon juice",
+        "note": "3/4 part"
+      },
+      {
+        "quantity": null,
+        "unit": "",
+        "item": "ice",
+        "note": "for shaking and serving"
+      }
+    ],
+    "steps": [
+      "For the syrup, combine honey and water in a small pot over medium heat and bring to a boil.",
+      "Add the cranberries, cover, take off the heat, and steep 2 hours.",
+      "Strain the syrup; roll the steeped cranberries in sugar to make a sugared garnish.",
+      "Shake the bourbon, lemon juice, and cranberry honey syrup with ice until chilled.",
+      "Strain into a glass over fresh ice and garnish with the sugared cranberries."
+    ]
   }
 ]
