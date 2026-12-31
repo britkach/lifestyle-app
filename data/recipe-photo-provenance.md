@@ -98,3 +98,12 @@ One recipe saved on Facebook, added by the recipe auto-update job. Same method a
 | Roasted Feta Tomato Soup (`roasted-feta-tomato-soup`) | (800x602) | image-search: "roasted feta tomato soup bowl" | https://theplantbasedschool.com/roasted-tomato-soup/ |
 | Crispy Potato Stacks with Garlic Herb Butter (`crispy-potato-stacks-garlic-herb-butter`) | (800x1000) | image-search: "crispy potato stacks muffin tin garlic butter" | https://dishicious.com/potato-stacks-garlic-herb-butter/ |
 | Cranberry Gold Rush (`cranberry-gold-rush`) | (650x975) | image-search: "cranberry bourbon gold rush cocktail" | https://dreeborba.blogspot.com/2021/05/christmas-bourbon-drinks-bourbon.html |
+
+## Auto-update additions — 2026-12-31
+
+2 recipes saved on Facebook, added by a manual recipe update run (same rules as the Sunday auto-update). Same photo method as above: image-search photo of the dish (not the creator's photo), downloaded, resized to max 800px wide, JPEG quality 82, visually checked, stored as base64 in `data/recipe-photos-5.ts`; `app/api/recipe-photo/[id]/route.ts` now merges all five photo files.
+
+| Recipe | File | Source | Source page |
+|---|---|---|---|
+| Creamy Curry Lentil Soup (`creamy-curry-lentil-soup`) | (800x1067) | image-search: "creamy curry lentil soup bowl" | https://www.recipesbykatie.com/curry-lentil-soup/ |
+| Roasted Garlic Red Pepper Soup (`roasted-garlic-red-pepper-soup`) | (800x1200) | image-search: "roasted red pepper tomato soup bowl" | https://suebeehomemaker.com/creamy-roasted-red-pepper-tomato-soup/ |
